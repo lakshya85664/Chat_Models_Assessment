@@ -1,0 +1,20 @@
+============================================================
+STRETCH TASK - RATE LIMITER WITH QUEUEING
+============================================================
+
+Request 1 waiting for capacity...
+Request 1 admitted.
+Wait time: 0.00 seconds
+Limiter status: {'max_requests': 2, 'window_seconds': 10, 'requests_in_window': 1, 'remaining_capacity': 1}
+
+Request 2 waiting for capacity...
+Request 2 admitted.
+Wait time: 0.00 seconds
+Limiter status: {'max_requests': 2, 'window_seconds': 10, 'requests_in_window': 2, 'remaining_capacity': 0}
+
+Request 3 waiting for capacity...
+Request 3 admitted.
+Wait time: 10.00 seconds
+Limiter status: {'max_requests': 2, 'window_seconds': 10, 'requests_in_window': 1, 'remaining_capacity': 1}
+
+STRETCH TASK COMPLETED

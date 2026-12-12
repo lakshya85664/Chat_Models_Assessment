@@ -1,0 +1,53 @@
+{
+    "task": "message_construction",
+    "model": "gpt-4o-mini",
+    "temperature": 0,
+    "results": {
+        "sequence_a": {
+            "model": "gpt-4o-mini",
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "Follow the latest user instruction carefully."
+                },
+                {
+                    "role": "human",
+                    "content": "Explain the answer in one sentence."
+                },
+                {
+                    "role": "ai",
+                    "content": "I will explain the answer in one sentence."
+                },
+                {
+                    "role": "human",
+                    "content": "What is 2 + 2? Reply with only the number."
+                }
+            ],
+            "response": "4",
+            "latency_seconds": 1.2368
+        },
+        "sequence_b": {
+            "model": "gpt-4o-mini",
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "Follow the latest user instruction carefully."
+                },
+                {
+                    "role": "human",
+                    "content": "What is 2 + 2? Reply with only the number."
+                },
+                {
+                    "role": "ai",
+                    "content": "The answer is four."
+                },
+                {
+                    "role": "human",
+                    "content": "Now explain the answer in one sentence."
+                }
+            ],
+            "response": "Two plus two equals four because when you combine two units with another two units, the total amount is four units.",
+            "latency_seconds": 1.2088
+        }
+    }
+}

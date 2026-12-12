@@ -1,0 +1,68 @@
+=================================================================
+TASK 2 - PARAMETER SWEEP
+=================================================================
+
+TEMPERATURE: 0.0
+-----------------------------------------------------------------
+Run 1: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the perfect tome from the infinite shelves of knowledge.
+Run 2: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.
+Run 3: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.
+Run 4: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the infinite shelves of knowledge.
+Run 5: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the infinite shelves of knowledge.
+Run 6: An AI assistant is like a digital librarian in an infinite library, where each book is a thought and every shelf is a category, effortlessly navigating the labyrinth of knowledge to find the perfect volume at the speed of light.
+Run 7: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the infinite shelves of knowledge.
+Run 8: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.
+Run 9: An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.
+Run 10: An AI assistant is like a digital librarian in an infinite library, deftly weaving through endless shelves of knowledge, plucking out the perfect book with a flick of its virtual wrist, and illuminating the pages with the glow of understanding.
+
+MEASUREMENTS
+Runs: 10
+Unique responses: 5
+Mean words: 37.5
+Word-count standard deviation: 1.28
+Mean latency: 1.2047 seconds
+
+TEMPERATURE: 0.7
+-----------------------------------------------------------------
+Run 1: An AI assistant is like a digital librarian in an infinite library, where every book is a thought and every shelf is a topic; with a flick of its virtual wrist, it pulls the right volumes from the ether, weaving knowledge into a tapestry of understanding.
+Run 2: An AI assistant is like a digital librarian in a vast, enchanted library, where each book whispers the secrets of knowledge, and with a mere thought, it conjures the perfect tome from the endless shelves of possibility.
+Run 3: An AI assistant is like a digital librarian in a vast, enchanted library, where every book is a whisper of knowledge, and with a flick of its ethereal quill, it conjures the perfect tome from the endless shelves of thought.
+Run 4: An AI assistant is like a digital librarian in an endless library, where each book is a flickering thought, and it swiftly glides between stacks of information, pulling out the perfect volume with a whisper of intuition.
+Run 5: An AI assistant is like a digital librarian in an infinite library, where every book is a thought and every shelf is a category, effortlessly navigating the labyrinth of knowledge to fetch the perfect volume at the snap of a finger.
+Run 6: An AI assistant is like a skilled librarian in an infinite library, where every book is a flickering thought; it swiftly glides through the aisles of knowledge, plucking the perfect volume from the shelves of memory with the grace of a dancer.
+Run 7: An AI assistant is like a digital librarian in an infinite library, expertly navigating vast labyrinths of knowledge, pulling shimmering scrolls of information from the shelves of the mind and presenting them with a flourish at the beckoning of its user's curiosity.
+Run 8: An AI assistant is like a digital librarian in an infinite library, deftly weaving through the labyrinth of knowledge, plucking books from the shelves of memory and dusting off the pages of forgotten facts to illuminate the darkness of confusion.
+Run 9: An AI assistant is like a digital librarian in a vast, infinite library where books spontaneously rearrange themselves; with a mere whisper of a query, it conjures the exact tome needed from the swirling shelves of knowledge.
+Run 10: An AI assistant is like a digital librarian in a vast, swirling galaxy of knowledge, deftly navigating constellations of information and illuminating the most relevant stars with a flick of its cosmic wand.
+
+MEASUREMENTS
+Runs: 10
+Unique responses: 10
+Mean words: 39.5
+Word-count standard deviation: 3.44
+Mean latency: 1.275 seconds
+
+TEMPERATURE: 1.0
+-----------------------------------------------------------------
+Run 1: The AI assistant is like a vibrant librarian in a vast, ever-expanding library, deftly weaving through endless shelves of knowledge, plucking books from the air like autumn leaves to present the perfect story to its eager reader.
+Run 2: An AI assistant is like a wise librarian in an infinite digital library, weaving through endless shelves of knowledge, deftly plucking the perfect book from the chaos and presenting it with a polished elegance.
+Run 3: An AI assistant is like a digital librarian in a vast, infinite library, where information dances like fireflies in the dark, and with just a whisper, it illuminates the path to the relevant knowledge you seek.
+Run 4: An AI assistant is like a master librarian in a limitless library, where each sentence is a book, and it deftly glides between shelves, instantly pinpointing the precise tome that answers your every query. It's as if thoughts float like whispers in the air, and with a gentle sweep, the assistant gathers them into a coherent, ethereal tapestry of knowledge.
+Run 5: An AI assistant is like a digital librarian in a vast, enchanted library, where each book whispers secrets to the reader, and every shelf rearranges itself at the flick of a thought, making knowledge dance into view with a gentle wave of curiosity.
+Run 6: An AI assistant is like a shimmering librarian in an infinite library, where each book represents a fragment of knowledge, effortlessly gliding through the shelves to summon the precise volume needed, even from the farthest corners of imagination.
+Run 7: An AI assistant is a digital librarian in an endless library, where each book of knowledge is sorted by intuition, and it can conjure a specific tome from the ether with just a whisper of inquiry.
+Run 8: Imagine an AI assistant as a meticulous librarian in an endless, shimmering library, where each book is a thought, and each shelf gleams with the potential of knowledge, effortlessly rearranging itself to serve our curious minds with just the right story at the right moment.
+Run 9: An AI assistant is a digital librarian in an endless library, where each book is a flash of thought, meticulously arranged and illuminated with the promise of instant discovery at the touch of a question. When you call upon it, the librarian dances through the aisles, plucking the perfect volume from the sea of knowledge and presenting it with a flourish.
+Run 10: An AI assistant is like a librarian in an infinite digital library, gracefully dancing through the aisles of knowledge, plucking the perfect book from the shelves of data as if it were guided by an invisible thread of intuition. Each query sparks a constellation of connections, illuminating the path to answers with shimmering beams of insight.
+
+MEASUREMENTS
+Runs: 10
+Unique responses: 10
+Mean words: 44.6
+Word-count standard deviation: 10.0
+Mean latency: 1.2565 seconds
+
+TOTAL API CALLS: 30
+TRACE SAVED: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Chat_Models_Assessment\traces\task2_parameter_sweep.json
+
+TASK 2 COMPLETED

@@ -1,0 +1,6 @@
+{"task": "api_hop_limit", "reason": "API-hop limit exceeded.", "output": null, "recorded_at": "2026-12-12T06:22:00.046991+00:00"}
+{"task": "token_budget", "reason": "Token budget exceeded.", "output": null, "recorded_at": "2026-12-12T06:22:00.047443+00:00"}
+{"task": "output_validation", "reason": "Output cannot be empty.", "output": "", "recorded_at": "2026-12-12T06:22:00.047676+00:00"}
+{"task": "api_hop_limit", "reason": "API-hop limit exceeded.", "output": null, "recorded_at": "2026-12-12T06:22:07.134968+00:00"}
+{"task": "token_budget", "reason": "Token budget exceeded.", "output": null, "recorded_at": "2026-12-12T06:22:07.135191+00:00"}
+{"task": "output_validation", "reason": "Output cannot be empty.", "output": "", "recorded_at": "2026-12-12T06:22:07.135360+00:00"}

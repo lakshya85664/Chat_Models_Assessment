@@ -1,0 +1,15 @@
+=================================================================
+TASK 3 - MODEL RESILIENCE
+=================================================================
+Provider used: primary
+Fallback used: False
+Response: Retries and fallback models improve reliability by providing mechanisms to handle transient failures and ensure continuity of service. 
+
+1. **Retries**: When a request fails due to temporary issues (like network glitches), automatically retrying the request can often succeed without user intervention. This reduces the impact of short-lived errors.
+
+2. **Fallback Models**: When a primary service fails, fallback mechanisms can redirect requests to a secondary service or provide a default response. This ensures that users still receive a functional experience, even if the primary system is down.
+
+Together, these strategies enhance system robustness, minimize downtime, and improve user satisfaction by maintaining service availability.
+Total elapsed: 2.2142 seconds
+Trace saved: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Chat_Models_Assessment\traces\task3_resilience.json
+TASK 3 COMPLETED

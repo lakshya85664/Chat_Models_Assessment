@@ -1,0 +1,11 @@
+============================================================
+SHARED GUARDRAILS DEMONSTRATION
+============================================================
+API-hop protection: API-hop limit exceeded.
+Token budget protection: Token budget exceeded.
+Output validation: Output cannot be empty.
+Valid output: The model response passed validation.
+Remaining API hops: 0
+Remaining token budget: 300
+Quarantine file: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Chat_Models_Assessment\evidence\outputs\quarantine.jsonl
+GUARDRAILS DEMONSTRATION COMPLETED

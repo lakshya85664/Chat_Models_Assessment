@@ -1,0 +1,176 @@
+{
+    "model": "gpt-4o-mini",
+    "task": "parameter_sweep",
+    "prompt": "Describe an imaginative metaphor for how an AI assistant organizes and retrieves information. Use one or two sentences.",
+    "temperatures": [
+        0.0,
+        0.7,
+        1.0
+    ],
+    "total_api_calls": 30,
+    "results": {
+        "0.0": {
+            "temperature": 0.0,
+            "runs": 10,
+            "outputs": [
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the perfect tome from the infinite shelves of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the infinite shelves of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the infinite shelves of knowledge.",
+                "An AI assistant is like a digital librarian in an infinite library, where each book is a thought and every shelf is a category, effortlessly navigating the labyrinth of knowledge to find the perfect volume at the speed of light.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the infinite shelves of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.",
+                "An AI assistant is like a digital librarian in an infinite library, deftly weaving through endless shelves of knowledge, plucking out the perfect book with a flick of its virtual wrist, and illuminating the pages with the glow of understanding."
+            ],
+            "unique_responses": 5,
+            "response_frequencies": {
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the perfect tome from the infinite shelves of knowledge.": 1,
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the endless shelves of knowledge.": 4,
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book is a flickering thought, and with a mere whisper, it conjures the exact tome needed from the infinite shelves of knowledge.": 3,
+                "An AI assistant is like a digital librarian in an infinite library, where each book is a thought and every shelf is a category, effortlessly navigating the labyrinth of knowledge to find the perfect volume at the speed of light.": 1,
+                "An AI assistant is like a digital librarian in an infinite library, deftly weaving through endless shelves of knowledge, plucking out the perfect book with a flick of its virtual wrist, and illuminating the pages with the glow of understanding.": 1
+            },
+            "word_counts": [
+                36,
+                37,
+                37,
+                37,
+                37,
+                40,
+                37,
+                37,
+                37,
+                40
+            ],
+            "mean_words": 37.5,
+            "word_count_stddev": 1.28,
+            "mean_latency_seconds": 1.2047,
+            "latencies_seconds": [
+                1.3627,
+                1.2796,
+                1.1043,
+                1.2795,
+                1.0778,
+                1.1114,
+                1.0424,
+                1.3584,
+                1.2709,
+                1.1602
+            ]
+        },
+        "0.7": {
+            "temperature": 0.7,
+            "runs": 10,
+            "outputs": [
+                "An AI assistant is like a digital librarian in an infinite library, where every book is a thought and every shelf is a topic; with a flick of its virtual wrist, it pulls the right volumes from the ether, weaving knowledge into a tapestry of understanding.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book whispers the secrets of knowledge, and with a mere thought, it conjures the perfect tome from the endless shelves of possibility.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where every book is a whisper of knowledge, and with a flick of its ethereal quill, it conjures the perfect tome from the endless shelves of thought.",
+                "An AI assistant is like a digital librarian in an endless library, where each book is a flickering thought, and it swiftly glides between stacks of information, pulling out the perfect volume with a whisper of intuition.",
+                "An AI assistant is like a digital librarian in an infinite library, where every book is a thought and every shelf is a category, effortlessly navigating the labyrinth of knowledge to fetch the perfect volume at the snap of a finger.",
+                "An AI assistant is like a skilled librarian in an infinite library, where every book is a flickering thought; it swiftly glides through the aisles of knowledge, plucking the perfect volume from the shelves of memory with the grace of a dancer.",
+                "An AI assistant is like a digital librarian in an infinite library, expertly navigating vast labyrinths of knowledge, pulling shimmering scrolls of information from the shelves of the mind and presenting them with a flourish at the beckoning of its user's curiosity.",
+                "An AI assistant is like a digital librarian in an infinite library, deftly weaving through the labyrinth of knowledge, plucking books from the shelves of memory and dusting off the pages of forgotten facts to illuminate the darkness of confusion.",
+                "An AI assistant is like a digital librarian in a vast, infinite library where books spontaneously rearrange themselves; with a mere whisper of a query, it conjures the exact tome needed from the swirling shelves of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, swirling galaxy of knowledge, deftly navigating constellations of information and illuminating the most relevant stars with a flick of its cosmic wand."
+            ],
+            "unique_responses": 10,
+            "response_frequencies": {
+                "An AI assistant is like a digital librarian in an infinite library, where every book is a thought and every shelf is a topic; with a flick of its virtual wrist, it pulls the right volumes from the ether, weaving knowledge into a tapestry of understanding.": 1,
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book whispers the secrets of knowledge, and with a mere thought, it conjures the perfect tome from the endless shelves of possibility.": 1,
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where every book is a whisper of knowledge, and with a flick of its ethereal quill, it conjures the perfect tome from the endless shelves of thought.": 1,
+                "An AI assistant is like a digital librarian in an endless library, where each book is a flickering thought, and it swiftly glides between stacks of information, pulling out the perfect volume with a whisper of intuition.": 1,
+                "An AI assistant is like a digital librarian in an infinite library, where every book is a thought and every shelf is a category, effortlessly navigating the labyrinth of knowledge to fetch the perfect volume at the snap of a finger.": 1,
+                "An AI assistant is like a skilled librarian in an infinite library, where every book is a flickering thought; it swiftly glides through the aisles of knowledge, plucking the perfect volume from the shelves of memory with the grace of a dancer.": 1,
+                "An AI assistant is like a digital librarian in an infinite library, expertly navigating vast labyrinths of knowledge, pulling shimmering scrolls of information from the shelves of the mind and presenting them with a flourish at the beckoning of its user's curiosity.": 1,
+                "An AI assistant is like a digital librarian in an infinite library, deftly weaving through the labyrinth of knowledge, plucking books from the shelves of memory and dusting off the pages of forgotten facts to illuminate the darkness of confusion.": 1,
+                "An AI assistant is like a digital librarian in a vast, infinite library where books spontaneously rearrange themselves; with a mere whisper of a query, it conjures the exact tome needed from the swirling shelves of knowledge.": 1,
+                "An AI assistant is like a digital librarian in a vast, swirling galaxy of knowledge, deftly navigating constellations of information and illuminating the most relevant stars with a flick of its cosmic wand.": 1
+            },
+            "word_counts": [
+                46,
+                37,
+                40,
+                37,
+                41,
+                42,
+                42,
+                40,
+                37,
+                33
+            ],
+            "mean_words": 39.5,
+            "word_count_stddev": 3.44,
+            "mean_latency_seconds": 1.275,
+            "latencies_seconds": [
+                1.293,
+                1.6293,
+                1.206,
+                1.7563,
+                1.1009,
+                1.2209,
+                1.0717,
+                1.2345,
+                1.1343,
+                1.1029
+            ]
+        },
+        "1.0": {
+            "temperature": 1.0,
+            "runs": 10,
+            "outputs": [
+                "The AI assistant is like a vibrant librarian in a vast, ever-expanding library, deftly weaving through endless shelves of knowledge, plucking books from the air like autumn leaves to present the perfect story to its eager reader.",
+                "An AI assistant is like a wise librarian in an infinite digital library, weaving through endless shelves of knowledge, deftly plucking the perfect book from the chaos and presenting it with a polished elegance.",
+                "An AI assistant is like a digital librarian in a vast, infinite library, where information dances like fireflies in the dark, and with just a whisper, it illuminates the path to the relevant knowledge you seek.",
+                "An AI assistant is like a master librarian in a limitless library, where each sentence is a book, and it deftly glides between shelves, instantly pinpointing the precise tome that answers your every query. It's as if thoughts float like whispers in the air, and with a gentle sweep, the assistant gathers them into a coherent, ethereal tapestry of knowledge.",
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book whispers secrets to the reader, and every shelf rearranges itself at the flick of a thought, making knowledge dance into view with a gentle wave of curiosity.",
+                "An AI assistant is like a shimmering librarian in an infinite library, where each book represents a fragment of knowledge, effortlessly gliding through the shelves to summon the precise volume needed, even from the farthest corners of imagination.",
+                "An AI assistant is a digital librarian in an endless library, where each book of knowledge is sorted by intuition, and it can conjure a specific tome from the ether with just a whisper of inquiry.",
+                "Imagine an AI assistant as a meticulous librarian in an endless, shimmering library, where each book is a thought, and each shelf gleams with the potential of knowledge, effortlessly rearranging itself to serve our curious minds with just the right story at the right moment.",
+                "An AI assistant is a digital librarian in an endless library, where each book is a flash of thought, meticulously arranged and illuminated with the promise of instant discovery at the touch of a question. When you call upon it, the librarian dances through the aisles, plucking the perfect volume from the sea of knowledge and presenting it with a flourish.",
+                "An AI assistant is like a librarian in an infinite digital library, gracefully dancing through the aisles of knowledge, plucking the perfect book from the shelves of data as if it were guided by an invisible thread of intuition. Each query sparks a constellation of connections, illuminating the path to answers with shimmering beams of insight."
+            ],
+            "unique_responses": 10,
+            "response_frequencies": {
+                "The AI assistant is like a vibrant librarian in a vast, ever-expanding library, deftly weaving through endless shelves of knowledge, plucking books from the air like autumn leaves to present the perfect story to its eager reader.": 1,
+                "An AI assistant is like a wise librarian in an infinite digital library, weaving through endless shelves of knowledge, deftly plucking the perfect book from the chaos and presenting it with a polished elegance.": 1,
+                "An AI assistant is like a digital librarian in a vast, infinite library, where information dances like fireflies in the dark, and with just a whisper, it illuminates the path to the relevant knowledge you seek.": 1,
+                "An AI assistant is like a master librarian in a limitless library, where each sentence is a book, and it deftly glides between shelves, instantly pinpointing the precise tome that answers your every query. It's as if thoughts float like whispers in the air, and with a gentle sweep, the assistant gathers them into a coherent, ethereal tapestry of knowledge.": 1,
+                "An AI assistant is like a digital librarian in a vast, enchanted library, where each book whispers secrets to the reader, and every shelf rearranges itself at the flick of a thought, making knowledge dance into view with a gentle wave of curiosity.": 1,
+                "An AI assistant is like a shimmering librarian in an infinite library, where each book represents a fragment of knowledge, effortlessly gliding through the shelves to summon the precise volume needed, even from the farthest corners of imagination.": 1,
+                "An AI assistant is a digital librarian in an endless library, where each book of knowledge is sorted by intuition, and it can conjure a specific tome from the ether with just a whisper of inquiry.": 1,
+                "Imagine an AI assistant as a meticulous librarian in an endless, shimmering library, where each book is a thought, and each shelf gleams with the potential of knowledge, effortlessly rearranging itself to serve our curious minds with just the right story at the right moment.": 1,
+                "An AI assistant is a digital librarian in an endless library, where each book is a flash of thought, meticulously arranged and illuminated with the promise of instant discovery at the touch of a question. When you call upon it, the librarian dances through the aisles, plucking the perfect volume from the sea of knowledge and presenting it with a flourish.": 1,
+                "An AI assistant is like a librarian in an infinite digital library, gracefully dancing through the aisles of knowledge, plucking the perfect book from the shelves of data as if it were guided by an invisible thread of intuition. Each query sparks a constellation of connections, illuminating the path to answers with shimmering beams of insight.": 1
+            },
+            "word_counts": [
+                37,
+                34,
+                36,
+                60,
+                43,
+                38,
+                36,
+                45,
+                61,
+                56
+            ],
+            "mean_words": 44.6,
+            "word_count_stddev": 10.0,
+            "mean_latency_seconds": 1.2565,
+            "latencies_seconds": [
+                1.2425,
+                1.0322,
+                1.1204,
+                1.3669,
+                1.7119,
+                1.2819,
+                1.0261,
+                1.1548,
+                1.3741,
+                1.2541
+            ]
+        }
+    }
+}

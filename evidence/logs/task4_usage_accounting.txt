@@ -1,0 +1,20 @@
+=================================================================
+TASK 4 - USAGE ACCOUNTING
+=================================================================
+Model: gpt-4o-mini
+Response:
+- **Cost Management**: Monitoring token usage and API costs helps organizations manage their budgets effectively, preventing unexpected expenses and ensuring that resources are allocated efficiently.
+
+- **Performance Optimization**: Tracking usage patterns allows for the identification of inefficiencies and bottlenecks in AI workflows, enabling teams to optimize their systems for better performance and reduced costs.
+
+- **Scalability and Planning**: Understanding token consumption and associated costs aids in forecasting future needs, facilitating better planning for scaling AI systems as demand grows or changes.
+-----------------------------------------------------------------
+Input tokens:  26
+Output tokens: 101
+Total tokens:  127
+Input cost:    $0.0000039000
+Output cost:   $0.0000606000
+Total cost:    $0.0000645000
+Elapsed time:  1.8085 seconds
+Trace saved:   E:\Tayana_Projects\Langchain_For_Agent_Engineering\Chat_Models_Assessment\traces\task4_usage_accounting.json
+TASK 4 COMPLETED
